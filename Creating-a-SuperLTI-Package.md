@@ -1,19 +1,21 @@
-1. Download a copy of [SuperLTI.exe](https://github.com/belowaverage-org/SuperLTI/releases).
-2. Create a PS1 script named "SuperLTI.ps1"
-3. Program the PS1 script to run an installer silently (or any powershell commands / scripts / programs).
+**1. Download a copy of [SuperLTI.exe](https://github.com/belowaverage-org/SuperLTI/releases).**
 
-Example:
+**2. Create a PS1 script named "SuperLTI.ps1"**
+
+**3. Program the PS1 script to run an installer silently (or any powershell commands / scripts / programs).**
+
+_Example:_
 
 ![](https://raw.githubusercontent.com/krisdb2009/documentation/master/images/SuperLTI/1.png)
 
-4. Test the script, then copy the script into a ZIP file named "SuperLTI.zip"
+**4. Test the script, then copy the script into a ZIP file named "SuperLTI.zip"**
 
-Example:
+_Example:_
 
 ![](https://raw.githubusercontent.com/krisdb2009/documentation/master/images/SuperLTI/2.png)
 
-5. Test the package all together by running SuperLTI.exe.
+**5. Test the package all together by running SuperLTI.exe.**
 
-Example:
+_Example:_
 
 ![](https://raw.githubusercontent.com/krisdb2009/documentation/master/images/SuperLTI/SuperLTI.gif)
