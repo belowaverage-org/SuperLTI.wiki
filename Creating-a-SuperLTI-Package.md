@@ -12,7 +12,7 @@ _Example:_
 
 ![](https://raw.githubusercontent.com/krisdb2009/documentation/master/images/SuperLTI/1.png)
 
-_Tip: Use the "Write-Progress" function as shown above to display a progress indicator the SuperLTI window as shown below._
+_Tip: Use the "Write-Progress" function as shown above to display a progress indicator in the SuperLTI window._
 
 <br>
 
