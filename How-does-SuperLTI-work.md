@@ -2,9 +2,9 @@
 
 **2. SuperLTI.exe looks for a SuperLTI.zip file in the current [working directory](https://en.wikipedia.org/wiki/Working_directory).**
 
-**3. SuperLTI.exe creates a folder located at C:\SuperLTI
+**3. SuperLTI.exe creates a folder located at C:\SuperLTI**
 
-**4. SuperLTI.exe Copies the SuperLTI.zip file from the current working directory to C:\SuperLTI
+**4. SuperLTI.exe Copies the SuperLTI.zip file from the current working directory to C:\SuperLTI**
 
 **5. SuperLTI.exe extracts the ZIP file to C:\SuperLTI\***
 
