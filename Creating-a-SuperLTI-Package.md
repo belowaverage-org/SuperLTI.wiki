@@ -8,6 +8,8 @@ _Example:_
 
 ![](https://raw.githubusercontent.com/krisdb2009/documentation/master/images/SuperLTI/1.png)
 
+_**Tip**: Use the "Write-Progress" function as shown above to display a progress indicator the SuperLTI window as shown below._
+
 **4. Test the script, then copy the script into a ZIP file named "SuperLTI.zip"**
 
 _Example:_
