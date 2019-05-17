@@ -9,3 +9,8 @@
 ![](https://raw.githubusercontent.com/krisdb2009/documentation/master/images/SuperLTI/mdt3.jpg)
 ![](https://raw.githubusercontent.com/krisdb2009/documentation/master/images/SuperLTI/mdt4.jpg)
 ![](https://raw.githubusercontent.com/krisdb2009/documentation/master/images/SuperLTI/mdt5.jpg)
+
+
+# Bonus Tip!
+### Upgrade all SuperLTI instances in MDT with this script:
+https://gist.github.com/krisdb2009/d63bff7388df17703cf9124affd0ef68
