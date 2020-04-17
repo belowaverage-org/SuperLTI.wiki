@@ -1,4 +1,4 @@
-* ### [How does SuperLTI work?](How-does-SuperLTI-work)
-* ### [Creating a SuperLTI Package](Creating-a-SuperLTI-Package)
-* ### [Utilizing SuperLTI packages in Microsoft Deployment Toolkit (LiteTouch)](Utilizing-SuperLTI-packages-in-Microsoft-Deployment-Toolkit)
-* ### [Utilizing SuperLTI packages in LanSweeper](Utilizing-SuperLTI-packages-in-LanSweeper)
+Documentation is located here:
+
+* [wiki.belowaverage.org](https://wiki.belowaverage.org/software/supersuite/superlti)
+* [GitHub](https://github.com/belowaverage-org/Wiki/blob/master/software/supersuite/superlti.md)
